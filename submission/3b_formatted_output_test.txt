@@ -1,4 +1,12 @@
+Script started on 2026-12-03 12:17:53-05:00 [<not executed on terminal>]
+from emotion_detection import emotion_detector
+emotion_detector("I am so happy I am doing this")
+exit()
 Python 3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0] on linux
 Type "help", "copyright", "credits" or "license" for more information.
->>> >>> {'anger': 0.0043079085, 'disgust': 0.00041127237, 'fear': 0.0037504788, 'joy': 0.9918804, 'sadness': 0.014091322, 'dominant_emotion': 'joy'}
->>> 
+>>> from emotion_detection import emotion_detector
+>>> emotion_detector("I am so happy I am doing this")
+{'anger': 0.0043079085, 'disgust': 0.00041127237, 'fear': 0.0037504788, 'joy': 0.9918804, 'sadness': 0.014091322, 'dominant_emotion': 'joy'}
+>>> exit()
+
+Script done on 2026-12-03 12:17:54-05:00 [COMMAND_EXIT_CODE="0"]
